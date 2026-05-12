@@ -1,0 +1,3830 @@
+{
+  "data": {
+    "allServiciosProductos": {
+      "nodes": [
+        {
+          "idServicio": 1001,
+          "identificador": "DGI-DCC-001",
+          "version": 0.01,
+          "nombre": "Servicio de Red Externa",
+          "descripcionTecnica": "Los recursos de la plataforma transversal de Comunicaciones del instituto que permiten la integración de los servicios de voz datos y video.",
+          "descripcionUsuario": "Proporcionar los recursos de la plataforma de comunicaciones del Instituto para la integración de los servicios de voz datos y video.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1002,
+          "identificador": "DGI-DCC-002",
+          "version": 0.01,
+          "nombre": "Servicio de Redes de Campus y redes de DataCenter",
+          "descripcionTecnica": "Los recursos de la plataforma transversal de Comunicaciones del instituto que permiten la conectividad de los usuarios a la red institucional.",
+          "descripcionUsuario": "Proporcionar los recursos necesarios para la plataforma de comunicaciones del Instituto para la conectividad de los usuarios a la red institucional.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1003,
+          "identificador": "DGI-DCC-003",
+          "version": 0.01,
+          "nombre": "Servicio de Telefonía",
+          "descripcionTecnica": "Servicio de telefonía para proporcionar a los usuarios un medio de comunicación de voz que le permita interactuar con usuarios dentro y fuera del Instituto que coadyuve a la realización de sus labores.",
+          "descripcionUsuario": "Proporcionar servicios de telefonía a los usuarios del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1004,
+          "identificador": "DGI-DCC-004",
+          "version": 0.01,
+          "nombre": "Servicio de Videoconferencia",
+          "descripcionTecnica": "Reuniones virtuales atreves de equipos de videoconferencia con las Oficinas de INEGI a nivel Nacional, así como Instituciones externas con las que el instituto tiene convenios.",
+          "descripcionUsuario": "Proporcionar servicios de videoconferencia a los usuarios del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1005,
+          "identificador": "DGI-DCC-005",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de Servidores",
+          "descripcionTecnica": "Los recursos de la plataforma transversal de Servidores de Cómputo del instituto que permitan la captación, procesamiento y difusión de la información.",
+          "descripcionUsuario": "Proporcionar los recursos de la plataforma de servidores de cómputo del Instituto que permitan la captación, procesamiento y difusión de la información.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1006,
+          "identificador": "DGI-DCC-006",
+          "version": 0.01,
+          "nombre": "Servicio de Almacenamiento",
+          "descripcionTecnica": "Instrumentar, proveer y vigilar el suministro de espacio de almacenamiento, así como el rendimiento y monitoreo de los servicios, a fin de contribuir a que las áreas del Instituto cuenten con el espacio de almacenamiento necesario para atender proyectos específicos.",
+          "descripcionUsuario": "Instrumentar, proveer y vigilar el suministro de espacio de almacenamiento, así como el rendimiento y monitoreo de los servicios.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1007,
+          "identificador": "DGI-DCC-007",
+          "version": 0.01,
+          "nombre": "Servicio de Centro de Datos",
+          "descripcionTecnica": "Los recursos de infraestructura de ambiente físico del instituto que proporcionan los mecanismos para mantener la integridad, disponibilidad y resguardo de la información electrónica.",
+          "descripcionUsuario": "Administrar el ambiente físico de los centros de datos para proporcionar los mecanismos que mantienen la integridad, disponibilidad y resguardo de la información electrónica del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1008,
+          "identificador": "DGI-DCC-008",
+          "version": 0.01,
+          "nombre": "Servicio de Respaldo",
+          "descripcionTecnica": "Realizar procedimientos para el respaldo, restauración y resguardo de información en medios magnéticos a solicitud de las Direcciones de Informática en las Unidades Administrativas.",
+          "descripcionUsuario": "Realizar el respaldo, restauración y resguardo en el Centro de Datos de la información electrónica a solicitud de las áreas del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1009,
+          "identificador": "DGI-DCC-009",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de la Capacidad y Configuración",
+          "descripcionTecnica": "Los mecanismos y procedimientos que permitan monitorear, administrar la capacidad y configuración de la plataforma transversal de Cómputo y Comunicaciones.",
+          "descripcionUsuario": "Instrumentar mecanismos que permitan monitorear y administrar la capacidad y configuración de la plataforma de cómputo y comunicaciones.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1010,
+          "identificador": "DGI-DCC-010",
+          "version": 0.01,
+          "nombre": "Servicio de Impresión y Digitalización",
+          "descripcionTecnica": "Apoyo a la CGI en la gestión de la instalación, reubicación y mantenimiento del acceso a los servicios de impresión, fotocopiado y digitalización de documentos.",
+          "descripcionUsuario": "Gestionar la instalación, reubicación, mantenimiento y acceso a los servicios de impresión, fotocopiado y digitalización de documentos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1011,
+          "identificador": "DGI-DCC-011",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de Sistemas Manejadores de Bases de Datos",
+          "descripcionTecnica": "Los recursos de la plataforma transversal de Cómputo de los sistemas Manejadores de Base de Datos del instituto que permitan la gestión de la información electrónica derivada de los procesos de captación, procesamiento y difusión de la misma.",
+          "descripcionUsuario": "Instrumentar los ambientes de bases de datos que permitan la gestión de información electrónica a las áreas del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1012,
+          "identificador": "DGI-DCC-012",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de Servidores de Aplicaciones",
+          "descripcionTecnica": "Proporcionar recursos de TIC de servidor de aplicaciones para el registro, procesamiento, explotación y difusión de la información de los proyectos del Instituto.",
+          "descripcionUsuario": "Proporcionar servidores de aplicaciones para el registro, procesamiento, explotación y difusión de la información de los proyectos del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1013,
+          "identificador": "DGI-DSI-001",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de identidades en red",
+          "descripcionTecnica": "Administrar los servicios de seguridad de carácter transversal que proporcionan los mecanismos necesarios para la identificación de usuarios y equipos en la red institucional.",
+          "descripcionUsuario": "Instrumentar mecanismos de seguridad informática transversal para la identificación de usuarios y equipos en la red institucional.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1014,
+          "identificador": "DGI-DSI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Control y monitoreo de Equipos de Usuario Final",
+          "descripcionTecnica": "Administrar los servicios de seguridad de carácter transversal que proporcionan los mecanismos necesarios para control y monitoreo de usuario final.",
+          "descripcionUsuario": "Instrumentar los mecanismos de seguridad informática transversal para el control y monitoreo de equipos de usuario final en la red institucional.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1015,
+          "identificador": "DGI-DSI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Control y monitoreo de Plataformas Transversales",
+          "descripcionTecnica": "Verificar que las plataformas transversales cuenten con los servicios de seguridad necesarios para su integración y operación a la plataforma Institucional.",
+          "descripcionUsuario": "Verificar que las plataformas transversales cuenten con los servicios de seguridad necesarios para su integración y operación.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1016,
+          "identificador": "DGI-DSI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Colaboración electrónica",
+          "descripcionTecnica": "Administrar los servicios de colaboración electrónica de carácter transversal para el usuario final.",
+          "descripcionUsuario": "Proporcionar los mecanismos de carácter transversal que le permitan al usuario final la colaboración electrónica.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1017,
+          "identificador": "DGI-DSI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Correo Electrónico y Mensajería",
+          "descripcionTecnica": "Administrar la plataforma para servicios de correo electrónico y mensajería con la finalidad de facilitar el intercambio de información.",
+          "descripcionUsuario": "Administrar la plataforma para servicios de correo electrónico y mensajería con la finalidad de facilitar el intercambio de información.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1018,
+          "identificador": "DGI-DSI-006",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión Centralizada",
+          "descripcionTecnica": "Proporcionar los mecanismos para estandarizar la identificación y autenticación de usuarios en aplicativos, unidades organizacionales y servicios dentro de la red INEGI.",
+          "descripcionUsuario": "Proporcionar los mecanismos para estandarizar la identificación y autenticación de usuarios en aplicativos, unidades organizacionales y servicios dentro de la red INEGI.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1019,
+          "identificador": "DGI-DSI-007",
+          "version": 0.01,
+          "nombre": "Servicio de Mesa de Ayuda",
+          "descripcionTecnica": "Proporcionar atención, orientación, información y soporte tecnológico a los usuarios tanto internos como externos del instituto, a fin de elevar la productividad y aprovechamiento de los recursos institucionales, a través de la comunicación permanente y canalización de sus requerimientos con las áreas de especialización técnica.",
+          "descripcionUsuario": "Proporcionar atención, orientación, información y soporte tecnológico a los usuarios tanto internos como externos del instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1020,
+          "identificador": "DGI-DSI-008",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación de Soporte Técnico",
+          "descripcionTecnica": "Administrar los servicios transversales para la solicitud de requerimientos tecnológicos, así como para la coordinación de las configuraciones y protección de antimalware de los equipos de cómputo del usuario final, proporcionando atención a las áreas informáticas para la resolución de problemas técnicos.",
+          "descripcionUsuario": "Proporcionar los servicios transversales a las áreas informáticas para la atención de requerimientos tecnológicos, la resolución de problemas técnicos, la coordinación de las configuraciones y la protección antimalware de los equipos de cómputo del usuario final.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1021,
+          "identificador": "DGI-DSI-009",
+          "version": 0.01,
+          "nombre": "Servicio de Hardware y Software de Usuario Final",
+          "descripcionTecnica": "Integrar y gestionar las necesidades del Instituto en materia de Hardware y licencias de software solicitadas por áreas informáticas.",
+          "descripcionUsuario": "Integrar y gestionar las necesidades del Instituto en materia de hardware y licencias de software de usuario final solicitadas por las áreas informáticas.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1022,
+          "identificador": "DGI-DSI-010",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación de Medidas de Seguridad en Infraestructura de Cómputo, Comunicaciones y Servicios Informáticos",
+          "descripcionTecnica": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática, para contribuir al aseguramiento de la plataforma de cómputo y comunicaciones, así como a los servicios informáticos.",
+          "descripcionUsuario": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1023,
+          "identificador": "DGI-DSI-011",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación del sistema integral de seguridad informática y comunicaciones",
+          "descripcionTecnica": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática, para contribuir al aseguramiento de los activos y servicios en materia de TIC. Coordinar y normar la arquitectura del sistema de seguridad informática del Instituto.",
+          "descripcionUsuario": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática en comunicaciones.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1024,
+          "identificador": "DGI-DSI-012",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación de medidas de seguridad en sistemas informáticos y Bases de Datos",
+          "descripcionTecnica": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática, para contribuir al aseguramiento de los sistemas informáticos y base de datos, con base en pruebas de seguridad y desempeño en sistemas informáticos, auditorías a sistemas informáticos, coordinación de la incorporación de medidas de seguridad en sistemas informáticos y bases de datos.",
+          "descripcionUsuario": "Coordinar la incorporación de medidas de seguridad en sistemas informáticos y bases de datos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1025,
+          "identificador": "DGI-DPNI-001",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de la Oficina de la CGI",
+          "descripcionTecnica": "Coordinar la atención y seguimiento a los servicios de gestión de la oficina de la CGI, a fin de cumplir con los calendarios y compromisos de su ámbito.",
+          "descripcionUsuario": "Coordinar la atención y seguimiento a los servicios de gestión de la oficina de la CGI, a fin de cumplir con los calendarios y compromisos de su ámbito.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1026,
+          "identificador": "DGI-DPNI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de archivos de la CGI",
+          "descripcionTecnica": "Mantener los archivos debidamente organizados y conservados, a fin de apoyar la ejecución de las atribuciones y funciones de la CGI.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1027,
+          "identificador": "DGI-DPNI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación en la atención y seguimiento a procesos de auditoría y atención a solicitudes de transparencia",
+          "descripcionTecnica": "Coordinar la operación de los servicios de atención y seguimiento en materia de transparencia competencia de la CGI, acatando las disposiciones normativas al respecto, así como de los requerimientos de las diferentes instancias fiscalizadoras y de las auditorías programadas y realizadas por el Órgano Interno de Control a fin de que se cuente con los elementos de medición y control necesarios para la buena administración de los recursos institucionales.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1028,
+          "identificador": "DGI-DPNI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Control de recursos informáticos",
+          "descripcionTecnica": "Brindar los servicios correspondientes al control de recursos para satisfacer las necesidades internas en la materia, de la Dirección de Planeación y Normatividad Informática.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1029,
+          "identificador": "DGI-DPNI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Normatividad en materia de TIC",
+          "descripcionTecnica": "Generar propuestas para disposiciones que habrán de integrarse al marco normativo de TIC y a los manuales de organización y procedimientos de la CGI, a través de la investigación, análisis y discusión entre las áreas responsables e involucradas; así como proporcionar soporte normativo al personal y a las Unidades Administrativas que tienen relación con las Unidades del Estado del SNIEG, en materia de TIC.",
+          "descripcionUsuario": "Generar y gestionar proyectos normativos en materia de TIC del Instituto, así como atender las consultas sobre las disposiciones normativas emitidas por la CGI.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1030,
+          "identificador": "DGI-DPNI-006",
+          "version": 0.01,
+          "nombre": "Servicio de Documentación de la organización y procesos informáticos",
+          "descripcionTecnica": "Actualizar la información contenida en el Manual de Organización Específico de la CGI y el Manual de Procedimientos de la CGI conforme a las modificaciones en la estructura y procesos de trabajo, así como opinar sobre las estructuras propuestas en las áreas informáticas de las Unidades Administrativas en coordinación con las Direcciones de Informática en las UA.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1031,
+          "identificador": "DGI-DPNI-007",
+          "version": 0.01,
+          "nombre": "Servicio de Medición del desempeño en proyectos y servicios de TIC",
+          "descripcionTecnica": "Analizar, diseñar, generar y promover los instrumentos de medición de los Proyectos de TIC, los procesos y los Servicios Informáticos que permitan evaluar su desempeño, a fin de contribuir a la toma de decisiones racional y eficiente en el uso y aprovechamiento de las TIC.",
+          "descripcionUsuario": "Analizar, diseñar, generar y promover los instrumentos de medición de los Proyectos de TIC, los procesos y los Servicios Informáticos que permitan evaluar su desempeño.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1032,
+          "identificador": "DGI-DPNI-008",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte a la integración y seguimiento a instrumentos de planeación",
+          "descripcionTecnica": "Brindar soporte a la integración, seguimiento de los avances, las estrategias y objetivos establecidos en el PETIC, POIA, SIA metas y otros instrumentos de planeación, con el propósito de tener un mejor rendimiento en la ejecución de las tareas implicadas, estableciendo un modelo que permita administrar y coordinar las Iniciativas, Proyectos y Servicios de TIC derivados de la Planeación Estratégica de TIC del Instituto.",
+          "descripcionUsuario": "Brindar soporte a la integración, seguimiento de los avances, las estrategias y objetivos establecidos en diversos instrumentos de planeación.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1033,
+          "identificador": "DGI-DPNI-009-v0.02",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación con áreas informáticas y soporte a grupos de TIC",
+          "descripcionTecnica": "Ser el Punto de enlace perteneciente a la Dirección General de Informática (DGI) para la interacción y comunicación con las diferentes áreas informáticas en las Unidades Administrativas (UA) de tal forma que la DGI otorgue el soporte requerido para mantener un modelo que permita conceptualizar, planear, ejecutar, monitorear y cerrar las Iniciativas y Proyectos de TIC derivados de la Planeación Estratégica de TIC del Instituto. Así mismo, crear los grupos de trabajo necesarios en materia de TIC, brindarles el apoyo y seguimiento requerido, con la finalidad de cumplir con los resultados u objetivos propuestos. De la misma manera, apoyar en las sesiones del Grupo de Coordinación de TIC (GCTIC) para que se realicen las actividades en materia de TIC de forma coordinada con las áreas informáticas de las UA. ",
+          "descripcionUsuario": "Proporcionar el soporte requerido a grupos de trabajo en materia de TIC y grupo técnicos de TIC, así como la coordinación con las Direcciones de Área de la CGI y las Direcciones de Informática en las UA.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [
+            {
+              "idProductoServicio": 844,
+              "claveProductoServicio": "1033PROD-001",
+              "nombre": "Integración y seguimiento de los Grupos Operativos de TIC",
+              "descripcion": "Este producto consiste en conformar grupos operativos de TIC mediante la plataforma Microsoft Teams, garantizando el flujo de información para el seguimiento de cada grupo operativo, supervisando la documentación del plan inicial de cada iniciativa o proyecto que cuente con la opinión técnica favorable del Grupo de Coordinación de TIC (GCTIC). Además, incluye la revisión y ajuste de dicho plan, así como la validación y aprobación de las sugerencias por parte del grupo operativo, asegurando una gestión colaborativa y eficiente.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 847,
+                  "clavePerfilProducto": "844PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 845,
+              "claveProductoServicio": "1033PROD-002",
+              "nombre": "Coordinación y gestión de las sesiones del Grupo de Coordinación de TIC (GCTIC)",
+              "descripcion": "Este producto garantiza la organización eficiente y la toma de decisiones estratégicas en materia tecnológica, mediante la planificación y coordinación de las sesiones del GCTIC, facilitando el análisis técnico y asegurando la alineación de las iniciativas y proyectos de TIC con los objetivos institucionales, fortaleciendo la gobernanza y la optimización de recursos.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 848,
+                  "clavePerfilProducto": "845PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 846,
+              "claveProductoServicio": "1033PROD-003",
+              "nombre": "Seguimiento de los acuerdos establecidos durante las sesiones del Grupo de Coordinación de TIC (GCTIC), así como la elaboración de la documentación correspondiente a dichas sesiones ",
+              "descripcion": "Este producto asegura el seguimiento de los acuerdos definidos en las sesiones del Grupo de Coordinación de TIC (GCTIC), garantizando que cada compromiso se cumpla en tiempo y forma. Además, mantiene la trazabilidad de las decisiones y fortalece la coordinación entre las áreas involucradas, promoviendo transparencia y eficiencia en la gestión de acuerdos.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 849,
+                  "clavePerfilProducto": "846PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 847,
+              "claveProductoServicio": "1033PROD-004",
+              "nombre": "Solución a requerimientos de soporte en la atención de necesidades presentadas por parte de las áreas informáticas",
+              "descripcion": "Este producto garantiza una atención eficaz y coordinada a las necesidades planteadas por las áreas informáticas, asegurando una comunicación clara y oportuna que facilita la toma de decisiones y la continuidad operativa, promoviendo la colaboración entre áreas.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 850,
+                  "clavePerfilProducto": "847PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            }
+          ],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1034,
+          "identificador": "DGI-DPNI-010-v0.02",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y seguimiento de los instrumentos de planeación tecnológica",
+          "descripcionTecnica": "Brindar soporte a la integración, seguimiento de los avances, las estrategias y objetivos establecidos en el PETIC, POIA, SIA metas y otros instrumentos de planeación, con el propósito de tener un mejor rendimiento en la ejecución de las tareas implicadas, estableciendo un modelo que permita administrar y coordinar las Iniciativas, Proyectos y Servicios de TIC derivados de la Planeación Estratégica de TIC del Instituto.",
+          "descripcionUsuario": "Proporcionar la administración, seguimiento y ejecución del POIA, de la Cartera de Iniciativas y Proyectos de TIC, del Catálogo de Servicios Informáticos, entre otros instrumentos de planeación, con la finalidad de maximizar el aprovechamiento de las TIC. ",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [
+            {
+              "idProductoServicio": 838,
+              "claveProductoServicio": "1034PROD-001",
+              "nombre": "Publicación y actualización de la Cartera de Programas de TIC",
+              "descripcion": "Este producto consiste en la integración, actualización y publicación de la Cartera de Programas de TIC, asegurando que los movimientos y cambios realizados en la cartera se reflejen oportunamente.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 841,
+                  "clavePerfilProducto": "838PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 839,
+              "claveProductoServicio": "1034PROD-002",
+              "nombre": "Integración y Seguimiento del Programa Operativo Informático Anual (POIA)",
+              "descripcion": "Este producto comprende la integración, actualización y seguimiento del Programa Operativo Informático Anual (POIA), asegurando que los movimientos y cambios realizados en el programa se reflejen oportunamente.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 842,
+                  "clavePerfilProducto": "839PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 840,
+              "claveProductoServicio": "1034PROD-003",
+              "nombre": "Integración y Seguimiento de la Cartera de Iniciativas y Proyectos de TIC",
+              "descripcion": "Este producto comprende la integración, actualización y seguimiento de la Cartera de Iniciativas y proyectos de TIC.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 843,
+                  "clavePerfilProducto": "840PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 841,
+              "claveProductoServicio": "1034PROD-004",
+              "nombre": "Publicación y actualización de los Diseños de Servicios Informáticos",
+              "descripcion": "Este producto consiste en la integración, actualización y publicación de los Diseños de Servicios Informáticos.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 844,
+                  "clavePerfilProducto": "841PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 842,
+              "claveProductoServicio": "1034PROD-005",
+              "nombre": "Integración, seguimiento y actualización de los avances en el Programa de Trabajo",
+              "descripcion": "Este servicio consiste en la integración, seguimiento y actualización de los avances en el Programa de Trabajo.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 845,
+                  "clavePerfilProducto": "842PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 843,
+              "claveProductoServicio": "1034PROD-006",
+              "nombre": "Publicación y seguimiento de los avances del Programa Estratégico de TIC (PETIC) ",
+              "descripcion": "Este producto consiste en brindar propuestas de estrategias y objetivos para establecerse en el PETIC, además proporciona el seguimiento a los avances del PETIC.\n",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 846,
+                  "clavePerfilProducto": "843PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            }
+          ],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1035,
+          "identificador": "DGI-DPNI-011-v0.02",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación del programa de formación y capacitación del personal informático",
+          "descripcionTecnica": "Colaborar con la Dirección de Capacitación en la integración de la identificación de necesidades de capacitación en el área de informática, mediante el análisis de perfiles, funciones y requerimientos técnicos del personal, a su vez dar seguimiento al programa de formación y capacitación del personal informático diseñado por dicha dirección, gestionando las inscripciones del personal a cursos internos y externos, así como en actividades de profesionalización especializada. El objetivo es garantizar que las competencias técnicas del personal se alineen con las necesidades de cada área, promoviendo el desarrollo continuo y la mejora del desempeño institucional. ",
+          "descripcionUsuario": "Coordinar y facilitar la capacitación interna y externa del personal de la DGI y Presidencia, con el objetivo de fortalecer sus conocimientos técnicos y habilidades profesionales para un desempeño eficiente de sus funciones; esto incluye la gestión de inscripciones a cursos informáticos, el seguimiento al programa de formación y capacitación del personal informático, y la colaboración con la Dirección de Capacitación para integrar la identificación de necesidades específicas. ",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [
+            {
+              "idProductoServicio": 848,
+              "claveProductoServicio": "1035PROD-001",
+              "nombre": "Coordinación del Programa Anual de Capacitación",
+              "descripcion": "Este producto se encarga de coordinar acciones que permitan identificar áreas de mejora en las competencias del personal, asegurando que las iniciativas formativas estén alineadas con los objetivos institucionales para fortalecer capacidades y optimizar el desempeño.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 851,
+                  "clavePerfilProducto": "848PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 849,
+              "claveProductoServicio": "1035PROD-002",
+              "nombre": "Diseño de Cursos informáticos Internos",
+              "descripcion": "Este producto consiste en diseñar cursos internos orientados al uso eficiente de herramientas informáticas, asegurando que los contenidos respondan a las necesidades de la organización y contribuyan al desarrollo de competencias clave en el personal, optimizando procesos y fortaleciendo el desempeño del personal.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 852,
+                  "clavePerfilProducto": "849PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 850,
+              "claveProductoServicio": "1035PROD-003",
+              "nombre": "Inscripción a cursos de TI como parte de la capacitación del personal informático",
+              "descripcion": "Este producto facilita la incorporación del personal informático a programas de formación en tecnologías de la información, asegurando una gestión eficiente de inscripciones y seguimiento que promueve el desarrollo de competencias clave y el fortalecimiento del desempeño técnico en la organización.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 853,
+                  "clavePerfilProducto": "850PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 851,
+              "claveProductoServicio": "1035PROD-004",
+              "nombre": "Seguimiento a los eventos internos y externos de capacitación",
+              "descripcion": "-",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 854,
+                  "clavePerfilProducto": "851PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            }
+          ],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1036,
+          "identificador": "DGI-DPNI-012",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación de la plantilla informática",
+          "descripcionTecnica": "Realizar las gestiones administrativas para la creación de plazas eventuales que desarrollan actividades informáticas en la CGI y en las UA, así mismo las gestiones solicitadas para la plantilla presupuestal.",
+          "descripcionUsuario": "Realizar gestiones administrativas y coordinación de plazas que desarrollan actividades informáticas.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1037,
+          "identificador": "DGI-DPNI-013",
+          "version": 0.01,
+          "nombre": "Servicio de Cooperación en materia de TIC",
+          "descripcionTecnica": "Cooperación Tecnológica con Organismos Internacionales y Unidades de Estado en la implementación de proyectos en materia de TIC que apoyen el uso de estándares tecnológicos, modelos, buenas prácticas o servicios de TIC.\n",
+          "descripcionUsuario": "Este servicio brinda apoyo técnico y estratégico en la implementación de proyectos de TIC. A través de esta cooperación, se facilita la incorporación de estándares tecnológicos, modelos de referencia, buenas prácticas y servicios, con el fin de fortalecer las capacidades institucionales, mejorar la interoperabilidad entre sistemas.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 1,
+            "desEstado": "Activo",
+            "claveEstado": "A",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [
+            {
+              "idProductoServicio": 829,
+              "claveProductoServicio": "1037PROD-001",
+              "nombre": "Desarrollo de sistemas y componentes que apoyen la adopción y uso de estándares, modelos y buenas prácticas ",
+              "descripcion": "Este producto consiste en el diseño, construcción e implementación de sistemas y componentes tecnológicos orientados a facilitar la adopción, integración y uso de estándares internacionales, modelos de referencia y buenas prácticas en el desarrollo y operación de soluciones institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 832,
+                  "clavePerfilProducto": "829PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 830,
+              "claveProductoServicio": "1037PROD-002",
+              "nombre": "Implementación de sistemas o componentes que apoyen la adopción y uso de estándares, modelos y buenas prácticas ",
+              "descripcion": "Este producto tiene como objetivo implementar sistemas y componentes tecnológicos existentes que permitan incorporar de manera efectiva estándares, modelos de referencia y buenas prácticas en los procesos institucionales, fortaleciendo la interoperabilidad, la calidad y la trazabilidad de las soluciones, asegurando la alineación con marcos internacionales reconocidos y la eficiencia operativa",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 833,
+                  "clavePerfilProducto": "830PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 831,
+              "claveProductoServicio": "1037PROD-003",
+              "nombre": "Operación y mantenimiento de sistemas o componentes implementados en infraestructura institucional ",
+              "descripcion": "Este subproducto comprende la operación, administración y mantenimiento de los sistemas y componentes tecnológicos implementados en la infraestructura institucional, garantizando su disponibilidad, continuidad, seguridad y rendimiento óptimo",
+              "subproducto": true,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 834,
+                  "clavePerfilProducto": "831PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 832,
+              "claveProductoServicio": "1037PROD-004",
+              "nombre": "Atención a requerimientos de soporte en materia de Implementación de sistemas y componentes que apoyen la adopción y uso de estándares, modelos y buenas prácticas ",
+              "descripcion": "Este producto contempla la atención y resolución de requerimientos de soporte técnico y funcional relacionados con la implementación de sistemas y componentes orientados a la adopción de estándares, modelos y buenas prácticas",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 835,
+                  "clavePerfilProducto": "832PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 833,
+              "claveProductoServicio": "1037PROD-005",
+              "nombre": "Análisis de nuevas herramientas existentes para determinar la viabilidad de implementación ",
+              "descripcion": "Este subproducto consiste en el análisis y evaluación de nuevas herramientas tecnológicas disponibles en el mercado, con el fin de determinar su viabilidad de adopción e implementación en la infraestructura institucional.",
+              "subproducto": true,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 836,
+                  "clavePerfilProducto": "833PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 834,
+              "claveProductoServicio": "1037PROD-006",
+              "nombre": "Colaboración en proyectos en materia de TIC ",
+              "descripcion": "Este producto abarca la participación y apoyo especializado en proyectos de Tecnologías de la Información y Comunicación (TIC), contribuyendo con conocimientos técnicos, metodológicos y de gestión para fortalecer el logro de objetivos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 837,
+                  "clavePerfilProducto": "834PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 835,
+              "claveProductoServicio": "1037PROD-007",
+              "nombre": " Modelado de datos orientado a modelos y estándares de referencia ",
+              "descripcion": "Este subproducto comprende la definición, diseño y estructuración de modelos de datos alineados con estándares y marcos de referencia reconocidos, con el objetivo de garantizar la interoperabilidad, consistencia y calidad de la información dentro de los sistemas institucionales.",
+              "subproducto": true,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 838,
+                  "clavePerfilProducto": "835PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 836,
+              "claveProductoServicio": "1037PROD-008",
+              "nombre": "Diseños en UI/UX ",
+              "descripcion": "Este subproducto consiste en la creación y desarrollo de interfaces de usuario (UI) y experiencias de usuario (UX) centradas en la usabilidad, accesibilidad y estética, con el propósito de ofrecer interacciones intuitivas, eficientes y satisfactorias en los sistemas y aplicaciones institucionales",
+              "subproducto": true,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 839,
+                  "clavePerfilProducto": "836PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 837,
+              "claveProductoServicio": "1037PROD-009",
+              "nombre": "Capacitación de habilidades para el desarrollo de productos de software ",
+              "descripcion": "Este subproducto contempla la formación y fortalecimiento de competencias técnicas y metodológicas orientadas al desarrollo de productos de software, promoviendo el uso de estándares, metodologías ágiles, herramientas modernas y buenas prácticas en el ciclo de vida de desarrollo",
+              "subproducto": true,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 840,
+                  "clavePerfilProducto": "837PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            }
+          ],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1038,
+          "identificador": "DGI-DPNI-014",
+          "version": 0.01,
+          "nombre": "Servicio de Arquitectura empresarial de TIC",
+          "descripcionTecnica": "Integración de la documentación y alienación de las plataformas transversales de TIC para mantener su capacidad de actualización.",
+          "descripcionUsuario": "Coordinar la integración de la documentación y alineación de las plataformas transversales de TIC.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1039,
+          "identificador": "DGI-DPNI-015",
+          "version": 0.01,
+          "nombre": "Servicio de Diseño y desarrollo de sistemas informáticos para las plataformas transversales",
+          "descripcionTecnica": "Realizar el diseño y desarrollo de productos de software con aplicación específica para atender necesidades de las áreas del instituto.",
+          "descripcionUsuario": "Realizar el diseño y desarrollo de productos de software con aplicación específica para atender necesidades de las áreas del instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1040,
+          "identificador": "DGI-DPNI-016",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación de la Plataforma Transversal de Servicios de Información Transversales",
+          "descripcionTecnica": "Realizar el desarrollo de componentes o aplicaciones  especiales de uso general por parte de las UA.",
+          "descripcionUsuario": "Coordinar el desarrollo de componentes o aplicaciones especiales de uso general por parte de las UA.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1041,
+          "identificador": "DGI-DPNI-017",
+          "version": 0.01,
+          "nombre": "Servicio de Instrumentación de nuevas tecnologías informáticas",
+          "descripcionTecnica": "Realizar los procesos de configuración, administración y mantenimiento para la implementación de nuevas tecnologías informáticas, con la finalidad de innovar en la mejora y atención de necesidades en materia de TIC.",
+          "descripcionUsuario": "Configurar, administrar y mantener implementaciones de nuevas tecnologías informáticas.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1042,
+          "identificador": "DGI-DPNI-018",
+          "version": 0.01,
+          "nombre": "Servicio de Innovación tecnológica",
+          "descripcionTecnica": "Colaborar en los procesos de investigación, innovación y prospectiva de TIC para la mejora de los servicios informáticos con los que cuenta el Instituto, así como la optimización de recursos de TIC.",
+          "descripcionUsuario": "Proporcionar servicios en materia de investigación, innovación y prospectiva de TIC para la mejora de los servicios informáticos con los que cuenta el Instituto, así como la optimización de recursos de TIC.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1043,
+          "identificador": "DGI-DPNI-019",
+          "version": 0.01,
+          "nombre": "Servicio de Integración y transferencia de nuevas tecnologías informáticas",
+          "descripcionTecnica": "Realizar los procesos de integración y transferencia de nuevas tecnologías informáticas, con la finalidad de innovar en la mejora y atención de necesidades en materia de TIC.",
+          "descripcionUsuario": "Realizar los procesos de integración y transferencia de nuevas tecnologías informáticas, con la finalidad de innovar en la mejora y atención de necesidades en materia de TIC.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1044,
+          "identificador": "DGI-DDS-001",
+          "version": 0.01,
+          "nombre": "Servicio de Verificación de estándares y resguardo de código fuente",
+          "descripcionTecnica": "Realizar los procesos de verificación de estándares y resguardo de código fuente, para favorecer la integridad, disponibilidad, privacidad y autenticidad de los sistemas informáticos de la Plataforma Transversal de Herramientas y Sistemas Informáticos.",
+          "descripcionUsuario": "Instrumentar mecanismos para la administración de código fuente para las áreas de desarrollo.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1045,
+          "identificador": "DGI-DDSI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Verificación y pruebas de los sistemas informáticos",
+          "descripcionTecnica": "Realizar los procesos de verificación y pruebas de los módulos de los sistemas informáticos, para validar el cumplimiento de sus objetivos, así como la correcta operación e integración a las Plataformas Transversales establecidas por la CGI.",
+          "descripcionUsuario": "Realizar los procesos de verificación y pruebas de los módulos desarrollados para sistemas informáticos, validar su operación e integración a las Plataformas Transversales establecidas por la CGI.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1046,
+          "identificador": "DGI-DDS-003",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte en el uso de módulos, componentes y subsistemas de la Plataforma Transversal de Herramientas y Sistemas Informáticos",
+          "descripcionTecnica": "Proporcionar soporte para el uso y reutilización de módulos, componentes y subsistemas de la Plataforma Transversal de Herramientas y Sistemas Informáticos.",
+          "descripcionUsuario": "Proporcionar soporte para el uso y reutilización de módulos, componentes y subsistemas de la plataforma de herramientas y sistemas informáticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1047,
+          "identificador": "DGI-DDSI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Integración y diseño de interfaces de la plataforma transversal de herramientas y sistemas informáticos",
+          "descripcionTecnica": "Construcción de interfaces diseñadas para la plataforma transversal de herramientas y sistemas informáticos, con la finalidad de que el sistema informático desarrollado se desempeñé de manera adecuada.",
+          "descripcionUsuario": "Construir interfaces diseñadas para la plataforma de herramientas y sistemas informáticos, con la finalidad de que los sistemas informáticos cumplan con los estándares del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1048,
+          "identificador": "DGI-DDSI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Diseño, documentación, codificación, depuración y pruebas de sistemas informáticos",
+          "descripcionTecnica": "Construcción de productos de software de aplicación Transversal para atender necesidades de las áreas sustantivas del instituto.",
+          "descripcionUsuario": "Desarrollar productos de software de aplicación transversal para atender necesidades de las áreas sustantivas del instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1049,
+          "identificador": "DGI-DDSI-006",
+          "version": 0.01,
+          "nombre": "Servicio de Integración e interoperabilidad con la plataforma transversal de herramientas y sistemas informáticos",
+          "descripcionTecnica": "Construcción e integración de la interoperabilidad con la plataforma transversal de herramientas y sistemas informáticos, para la mejora del proceso de integración de datos y la interoperabilidad entre los sistemas informáticos del Instituto.",
+          "descripcionUsuario": "Construir e integrar la interoperabilidad con la plataforma herramientas y sistemas informáticos, para la mejora del proceso de integración de datos y la interoperabilidad entre los sistemas informáticos del Instituto.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1050,
+          "identificador": "DGI-DDSI-007",
+          "version": 0.01,
+          "nombre": "Servicio de Ingeniería de sistemas informáticos y requerimientos",
+          "descripcionTecnica": "Determinar las características funcionales y no funcionales de los sistemas informáticos de la Plataforma Transversal de Herramientas y Sistemas Informáticos, así como las restricciones que deberán atenderse en el proceso de desarrollo.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1051,
+          "identificador": "DGI-DDSI-008",
+          "version": 0.01,
+          "nombre": "Servicio de Administración del entorno colaborativo de desarrollo de sistemas informáticos",
+          "descripcionTecnica": "Brindar un ambiente de trabajo que permita al equipo de desarrollo de los sistemas informáticos de la Plataforma Transversal de Herramientas y Sistemas Informáticos contar con un esquema de administración de repositorios de código fuente y base de datos, haciendo uso de las mejores prácticas y herramientas disponibles.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1052,
+          "identificador": "DGI-DDSI-009",
+          "version": 0.01,
+          "nombre": "Servicio de Administración y evaluación del servicio de desarrollo de la plataforma de herramientas y sistemas informáticos",
+          "descripcionTecnica": "Obtener información relevante sobre los aspectos a mejorar del servicio de desarrollo de la Plataforma de Herramientas y Sistemas Informáticos mediante su evaluación para mantener su continuidad y eficiencia en la operación.",
+          "descripcionUsuario": "Evaluar el servicio de desarrollo de la Plataforma de Sistemas Informáticos y Herramientas para proponer mejoras.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1053,
+          "identificador": "DGI-DDS-010",
+          "version": 0.01,
+          "nombre": "Servicio de Innovación e investigación en ingeniería de sistemas informáticos",
+          "descripcionTecnica": "Brindar la mejora y optimización en los procesos relacionados al desarrollo de la Plataforma de Herramientas y Sistemas Informáticos y así procurar su continuidad y eficiencia en la operación.",
+          "descripcionUsuario": "Instrumentar mejoras a los procesos de desarrollo de herramientas y sistemas informáticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1054,
+          "identificador": "DGI-DIIBD-001",
+          "version": 0.01,
+          "nombre": "Servicio de Modelado y diseño de datos",
+          "descripcionTecnica": "Proveer a las áreas informáticas del Instituto de la asesoría y medios para contar con modelos de datos que definan con claridad la estructura lógica de la información electrónica.",
+          "descripcionUsuario": "Proveer a las áreas informáticas del Instituto de la asesoría y medios para contar con modelos de datos que definan la estructura lógica de la información electrónica.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1055,
+          "identificador": "DGI-DIIBD-002",
+          "version": 0.01,
+          "nombre": "Servicio de Arquitectura de datos",
+          "descripcionTecnica": "Establecer la forma en que se almacenarán y utilizarán los datos en la Plataforma Transversal de Información Electrónica (PTIE), y cómo se podrá acceder a ellos para controlar el flujo de datos y garantizar su protección.",
+          "descripcionUsuario": "Coordinar la forma en que se podrán acceder, almacenar y utilizar los datos en la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1056,
+          "identificador": "DGI-DIIBD-003",
+          "version": 0.01,
+          "nombre": "Servicio de Analítica de datos",
+          "descripcionTecnica": "Proporcionar información electrónica y mecanismos necesarios para realizar el proceso de análisis de datos en la Plataforma Transversal de Información Electrónica (PTIE).",
+          "descripcionUsuario": "Proporcionar información electrónica y mecanismos necesarios para realizar el proceso de análisis de datos en la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1057,
+          "identificador": "DGI-DIIBD-004",
+          "version": 0.01,
+          "nombre": "Servicio de Herramientas de análisis de datos",
+          "descripcionTecnica": "Proporcionar herramientas de software orientadas al análisis de datos y metadatos integrados en la Plataforma Transversal de Información Electrónica (PTIE), que contribuyan al aprovechamiento de sus contenidos y en apoyo a la toma de decisiones.",
+          "descripcionUsuario": "Proporcionar herramientas de software orientadas al análisis de datos y metadatos integrados en la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1058,
+          "identificador": "DGI-DIIBD-005",
+          "version": 0.01,
+          "nombre": "Servicio de Herramientas de administración de la Plataforma Transversal de Información Electrónica",
+          "descripcionTecnica": "Instrumentar herramientas de software que faciliten la administración, operación de la plataforma transversal de información electrónica.",
+          "descripcionUsuario": "Instrumentar herramientas de software que faciliten la administración y operación de Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1059,
+          "identificador": "DGI-DIIBD-006",
+          "version": 0.01,
+          "nombre": "Servicio de Herramientas de integración de datos",
+          "descripcionTecnica": "Instrumentar herramientas de software para estandarizar el proceso de integración de datos, facilitando la administración, operación y uso de la plataforma transversal de información electrónica.",
+          "descripcionUsuario": "Instrumentar herramientas de software para estandarizar el proceso de integración de datos de la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1060,
+          "identificador": "DGI-DIIBD-007",
+          "version": 0.01,
+          "nombre": "Servicio de Calidad de Datos",
+          "descripcionTecnica": "Llevar a cabo el proceso de verificación y control de calidad de los datos de la información incorporada al Almacén de Datos Estadísticos.",
+          "descripcionUsuario": "Proporcionar el proceso de verificación y control de calidad de los datos de la información incorporada al almacén de datos estadísticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1061,
+          "identificador": "DGI-DIIBD-008",
+          "version": 0.01,
+          "nombre": "Servicio de Manejo y Administración de los Respaldos de Información Electrónica del Almacén de Datos Estadísticos",
+          "descripcionTecnica": "Gestionar los respaldos de las bases de datos de información electrónica del Almacén de Datos Estadísticos y llevar a cabo la comprobación de su vigencia y utilidad.",
+          "descripcionUsuario": "Gestionar los respaldos de las bases de datos de información electrónica del almacén de datos estadísticos y llevar a cabo la comprobación de su vigencia y utilidad.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1062,
+          "identificador": "DGI-DIIBD-009",
+          "version": 0.01,
+          "nombre": "Servicio de Integración de datos en el almacén de datos estadísticos",
+          "descripcionTecnica": "Administrar los servicios que permitan realizar la incorporación y/o actualización de los datos en el Almacén de Datos Estadísticos.",
+          "descripcionUsuario": "Instrumentar servicios para incorporar o actualizar datos en el almacén de datos estadísticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1063,
+          "identificador": "DGI-DIIBD-010",
+          "version": 0.01,
+          "nombre": "Servicio de Integración de Información en el Banco de Indicadores",
+          "descripcionTecnica": "Realizar la incorporación y mantenimiento de información en el Banco de Indicadores.",
+          "descripcionUsuario": "Realizar la incorporación y mantenimiento de información en el banco de indicadores.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1064,
+          "identificador": "DGI-DIIBD-011",
+          "version": 0.01,
+          "nombre": "Servicio de Información electrónica",
+          "descripcionTecnica": "Proporcionar servicios de información electrónica de la PTIE, para la atención de necesidades en la materia.",
+          "descripcionUsuario": "Proporcionar servicios de información electrónica de la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1065,
+          "identificador": "DGI-DIIBD-012",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte a usuarios que hacen uso de servicios de información electrónica",
+          "descripcionTecnica": "Proporcionar el soporte técnico relacionado con el uso de servicios de información electrónica de la PTIE, para la atención de necesidades en la materia.",
+          "descripcionUsuario": "Proporcionar el soporte técnico relacionado con el uso de servicios de información electrónica de la Plataforma Transversal de Información Electrónica (PTIE).",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1066,
+          "identificador": "DGI-DPBSI-001",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte administrativo en procesos de invitación a cuando menos tres personas y de adjudicación directa",
+          "descripcionTecnica": "Tramitar la adquisición de bienes o contratación de servicios solicitados por las diferentes áreas, llevando a cabo para ello la integración de expedientes para que se realicen las Invitaciones a Cuando Menos Tres Personas o Adjudicaciones Directas, así mismo, realizar los procedimientos de adjudicación relacionados con Compras Directas u Órdenes de Servicio, todo al amparo del Artículo 59 de las Normas en Materia de Adquisiciones, Arrendamientos y Servicios del Instituto Nacional de Estadística y Geografía.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1067,
+          "identificador": "DGI-DPBSI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Integración y seguimiento del programa de adquisiciones de TIC",
+          "descripcionTecnica": "Integrar y dar seguimiento al pago de compromisos derivados de adquisiciones y contrataciones de la CGI.",
+          "descripcionUsuario": "Integrar el programa de adquisiciones y contrataciones de TIC y dar seguimiento al gasto programado de los compromisos derivados.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1068,
+          "identificador": "DGI-DPBSI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Integración y seguimiento del presupuesto informático",
+          "descripcionTecnica": "Dar suficiencia presupuestal para el pago de compromisos derivados de adquisiciones y contrataciones de la CGI, así mismo llevar a cabo la aplicación y distribución del gasto derivado de los mismos.",
+          "descripcionUsuario": "Gestionar la suficiencia presupuestal para el pago de compromisos derivados de adquisiciones y contrataciones de servicios de la CGI, así mismo llevar a cabo la aplicación y distribución del gasto derivado de los mismos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1069,
+          "identificador": "DGI-DPBSI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte administrativo de la evaluación económica de bienes y servicios informáticos",
+          "descripcionTecnica": "Elaborar los indicadores del Valor Presente Neto y la Tasa Interna de Retorno relacionados con el análisis de costo-beneficio y evaluación económica de los proyectos de adquisición de bienes y/o contratación de servicios de TIC.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1070,
+          "identificador": "DGI-DPBSI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de pagos a proveedores derivado de contratos de bienes y servicios de la CGI",
+          "descripcionTecnica": "Tramitar los compromisos y requerimientos de pago relacionados con la adquisición de bienes y contratación de servicios informáticos mediante el procedimiento de fiscalización y validación de facturas establecido, con el fin de que cumplan con los requisitos normativos correspondientes.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1071,
+          "identificador": "DGI-DPBSI-006",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de los recursos financieros de la CGI",
+          "descripcionTecnica": "Dar suficiencia presupuestal para el pago de compromisos derivados de la operación, así como de las adquisiciones y contrataciones de la CGI, así mismo llevar a cabo la aplicación y distribución del gasto derivado de los mismos.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1072,
+          "identificador": "DGI-DPBSI-007",
+          "version": 0.01,
+          "nombre": "Servicio de Elaboración de investigaciones de mercado de bienes y servicios informáticos",
+          "descripcionTecnica": "Realizar la Investigación de Mercado (IM) a que se refieren el sexto párrafo del artículo 21 y los artículos 26 y 27 de las Normas en Materia de Adquisiciones, Servicios y Arrendamientos del Instituto Nacional de Estadística, Geografía e Informática (Normas); el numeral 8. Investigación de Mercado, del Manual de Adquisiciones, Arrendamientos y Servicios del Instituto Nacional de Estadística, Geografía e Informática (Manual) y en conformidad con la Guía para realizar IM de Bienes y a la Guía para Realizar IM de Servicios, localizadas en el apartado Guías y formatos para descarga ubicados en el Sistema Integral de Administración, según sea el caso, previo al inicio de los procedimientos de adquisición o contratación de Tecnologías de Información y Comunicaciones (TIC) para la Coordinación General de Informática (CGI) o Unidades Administrativas (UA) del INEGI que así lo soliciten.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1073,
+          "identificador": "DGI-DPBSI-008",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte administrativo en procesos licitatorios de contratación y adquisición de bienes y servicios informáticos",
+          "descripcionTecnica": "Desarrollar las gestiones necesarias para adquirir bienes o contratar servicios de Tecnologías de Información y Comunicaciones (TIC), conforme a las necesidades del Instituto mediante procedimientos de Licitación Pública, conforme a lo señalado en las Normas en Materia de Adquisiciones, Servicios y Arrendamientos del Instituto Nacional de Estadística, Geografía e Informática (Normas); el numeral 12. Licitación Pública, del Manual de Adquisiciones, Arrendamientos y Servicios del Instituto Nacional de Estadística, Geografía e Informática (Manual) y el Manual de Integración y Funcionamiento del Subcomité de Revisión de Convocatorias (Manual SRC), para la adquisición o contratación de Tecnologías de Información y Comunicaciones (TIC) solicitadas por la Coordinación General de Informática (CGI) o Unidades Administrativas (UA) del INEGI que así lo requieran.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1074,
+          "identificador": "DGI-DPBSI-009",
+          "version": 0.01,
+          "nombre": "Servicio de Control y distribución de activos de cómputo y comunicaciones de usuario final",
+          "descripcionTecnica": "Mantener permanentemente un Sistema de Administración de los activos de cómputo y comunicaciones para usuario final, apoyándose en el o los sistemas informáticos correspondientes para la trazabilidad de los equipos con el fin de atender las necesidades de los diferentes proyectos de TIC que se presentan en el Instituto.",
+          "descripcionUsuario": "Administrar los activos de cómputo y de comunicaciones para usuario final coordinando el registro de su trazabilidad.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1075,
+          "identificador": "DGI-DPBSI-010",
+          "version": 0.01,
+          "nombre": "Servicio de Control y distribución de licencias de Software",
+          "descripcionTecnica": "Realizar las actividades y procesos necesarios para proveer y administrar los derechos de uso de programas de software.",
+          "descripcionUsuario": "Administrar y distribuir los derechos de uso de programas de software.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1076,
+          "identificador": "DGI-DPBSI-011",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte administrativo en el seguimiento a obligaciones contractuales de TIC",
+          "descripcionTecnica": "Ofrecer a la CGI los servicios de planificación y seguimiento de instrumentos contractuales en materia de TIC fungiendo como responsable de estos para procurar que se atiendan las necesidades en la materia.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1077,
+          "identificador": "DGI-DPBSI-012",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte especializado en materia de informática jurídica",
+          "descripcionTecnica": "Ofrecer a la CGI los servicios de soporte especializado en materia de informática jurídica, procurando atender las necesidades en la materia.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1078,
+          "identificador": "DGI-DPBSI-013",
+          "version": 0.01,
+          "nombre": "Servicio de Integración y control de los expedientes para los procesos de adquisición y contratación de bienes y servicios de la CGI",
+          "descripcionTecnica": "Ofrecer a la CGI los Servicios de integración y control de los expedientes de procesos de adquisición y contratación de bienes y servicios de la CGI. fungiendo como responsable de estos para procurar que se atiendan las necesidades en la materia.",
+          "descripcionUsuario": "Servicio interno a la CGI",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1079,
+          "identificador": "UA-AGTI-001",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de la Capacitación en TIC en las UA",
+          "descripcionTecnica": "Colaborar con la CGI, en la Identificación de Necesidades de Capacitación en Informática; además de dar seguimiento del Programa de la Formación y Capacitación del Personal Informático en las UA, para cubrir las necesidades informáticas de Capacitación.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1080,
+          "identificador": "UA-AGTI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de Proyectos de TIC en las UA",
+          "descripcionTecnica": "Realizar los trámites para la gestión, administración y coordinación con la CGI de los proyectos de TIC en las Unidades Administrativas. Conforme a los lineamientos 40 y 41 de TIC del Instituto emitidos en 2018.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1081,
+          "identificador": "UA-AGTI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Actividades de Aseguramiento de la Normatividad de TIC en las UA",
+          "descripcionTecnica": "Verificar y dar cumplimiento a las disposiciones normativas para la organización, gobernanza y administración de las Áreas Informáticas, así como para la definición, operación y el uso de la Infraestructura Tecnológica y de los Servicios Informáticos del Instituto Nacional de Estadística y Geografía.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1082,
+          "identificador": "UA-AGTI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Atención a Solicitudes de Información en las UA",
+          "descripcionTecnica": "Atender con fundamento en el reglamento interior del INEGI artículo 49 inciso III, las solicitudes de información de los Órganos de Fiscalización, y/o solicitudes de la CGI.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1083,
+          "identificador": "UA-AGTI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo a la Implementación de Estándares y Nuevas Tecnologías en las UA",
+          "descripcionTecnica": "Atender con fundamento en las políticas para la administración y uso de los servicios tecnológicos, numeral V inciso A, las solicitudes de soporte y analizar la incorporación de nuevas tecnologías.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1084,
+          "identificador": "UA-AGTI-006",
+          "version": 0.01,
+          "nombre": "Servicio de Provisión de Recursos de TIC en las UA",
+          "descripcionTecnica": "Dar seguimiento a las gestiones derivadas de las solicitudes de necesidades en materia de recursos de TIC, con el fin de atender las necesidades de los diferentes proyectos de TIC que se presentan en el Instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1085,
+          "identificador": "UA-AGTI-007",
+          "version": 0.01,
+          "nombre": "Servicio de Seguimiento a la Ejecución del Gasto Informático en las UA",
+          "descripcionTecnica": "Dar seguimiento a las gestiones derivadas del presupuesto informático, y verificar que se cuente con suficiencia presupuestal para el pago de compromisos derivados de adquisiciones, contrataciones y actividades en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1086,
+          "identificador": "UA-AGTI-008",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo a Seguimiento de Contratos en las UA",
+          "descripcionTecnica": "Dar seguimiento a las medidas y a las gestiones derivadas de los compromisos contractuales adquiridos por el Instituto en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1087,
+          "identificador": "UA-AGTI-009",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de la actividad informática en las UA",
+          "descripcionTecnica": "Coordinar y brindar seguimiento a las actividades de los servicios informáticos y otras actividades afines a servicios en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1088,
+          "identificador": "UA-AGTI-010",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Administración de la Operación de los Proyectos de TIC y Servicios Informáticos en las UA",
+          "descripcionTecnica": "Coordinar y brindar seguimiento a las actividades que solicita la CGI, para ejecutar los servicios informáticos transversales, de dominios o de áreas específicas que coordina la CGI.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1089,
+          "identificador": "UA-GTIC-001",
+          "version": 0.01,
+          "nombre": "Servicio de Control de bienes y servicios considerados TIC en las UA",
+          "descripcionTecnica": "Servicio para la gestión de recursos de TIC, así como, el control para la asignación y redistribución de bienes y servicios considerados TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1090,
+          "identificador": "UA-GTIC-002",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de la Red de Campus y Red DataCenter en las UA",
+          "descripcionTecnica": "Gestionar y operar los recursos de la Plataforma Transversal de Comunicaciones del Instituto, con la finalidad de favorecer la conectividad de los usuarios a la Red Institucional.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1091,
+          "identificador": "UA-GTIC-003",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación del Servicio Telefónico en las UA",
+          "descripcionTecnica": "Gestionar y operar los recursos del servicio de telefonía para proporcionar a los usuarios un medio de comunicación de voz que permita interactuar con otros usuarios dentro y fuera del Instituto coadyuvando a la realización de sus labores.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1092,
+          "identificador": "UA-GTIC-004",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Videoconferencia en las UA",
+          "descripcionTecnica": "Servicio para gestionar reuniones virtuales en salas designadas a través de equipos de videoconferencia con las Oficinas de INEGI a nivel Nacional, así como Instituciones externas en las cuales el Instituto tiene convenio.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1093,
+          "identificador": "UA-GTIC-005",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y operación de la infraestructura de Comunicaciones en las UA",
+          "descripcionTecnica": "Servicio para realizar las gestiones para mantener o proporcionar la infraestructura informática.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1094,
+          "identificador": "UA-GTIC-006",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Impresión y Digitalización en las UA",
+          "descripcionTecnica": "Proporcionar apoyo a la CGI en la gestión de la instalación, reubicación y mantenimiento del acceso a los servicios de impresión, fotocopiado y digitalización de documentos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1095,
+          "identificador": "UA-GTIC-007",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Servicios de Colaboración en las UA",
+          "descripcionTecnica": "Servicio para realizar las gestiones necesarias con la finalidad de mantener o proporcionar los servicios de correo y mensajería, así como, colaboración electrónica.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1096,
+          "identificador": "UA-GTIC-008",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación con Mesa de Ayuda en las UA",
+          "descripcionTecnica": "Servicio de colaboración con mesa de ayuda para la coordinación en la atención y seguimiento de solicitudes de los servicios tecnológicos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1097,
+          "identificador": "UA-GTIC-009",
+          "version": 0.01,
+          "nombre": "Servicio de Administración y soporte de servidores de aplicativos en la DGGMA",
+          "descripcionTecnica": "Administrar y dar soporte a los Servidores de Cómputo del instituto que permitan la captación, procesamiento y difusión de la información.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1098,
+          "identificador": "UA-STTI-001",
+          "version": 0.01,
+          "nombre": "Servicio de soporte técnico en equipo de cómputo y software a usuario final en las UA",
+          "descripcionTecnica": "Proporcionar el soporte técnico requerido en la UA o en su caso, realizar la gestión correspondiente ante la CGI, por parte de los usuarios de las unidades administrativas (UA) en materia de hardware y software.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1099,
+          "identificador": "UA-STTI-002",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico en comunicaciones a usuario final en las UA",
+          "descripcionTecnica": "Proporcionar la gestión para el soporte técnico en red y telefonía, correo electrónico y redes sociales (Sitios de SharePoint, Teams, Yammer, etc.) que requieran los usuarios en las unidades administrativas.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1100,
+          "identificador": "UA-STTI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión del servicio de respaldo, restauración y resguardo de información electrónica en las UA",
+          "descripcionTecnica": "Gestionar el servicio de respaldo, restauración y resguardo de información electrónica crítica y temporal en medios magnéticos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1101,
+          "identificador": "UA-STTI-004",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico en Seguridad Informática en las UA",
+          "descripcionTecnica": "Gestionar las solicitudes de soporte a la firma electrónica, búsqueda de malware y spam que requieren los usuarios de equipo de cómputo de usuario final.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1102,
+          "identificador": "UA-STTI-005",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico a sistemas operativos o aplicaciones de Software Libre",
+          "descripcionTecnica": "-",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1103,
+          "identificador": "UA-DSS-001",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte y Asesoría a Usuarios de Sistemas Informáticos en las UA",
+          "descripcionTecnica": "Proporcionar directamente o en coordinación con mesa de ayuda, el soporte técnico a los usuarios de aplicativos y herramientas de software desarrollados en el Instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1104,
+          "identificador": "UA-DSS-002",
+          "version": 0.01,
+          "nombre": "Servicio de Desarrollo de Sistemas en las UA",
+          "descripcionTecnica": "Desarrollo e implementación de sistemas informáticos para la atención de necesidades en las Unidades Administrativas.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1105,
+          "identificador": "UA-DSS-003",
+          "version": 0.01,
+          "nombre": "Servicio de Mantenimiento a Sistemas en las UA",
+          "descripcionTecnica": "Brindar el mantenimiento requerido a los sistemas informáticos desarrollados por la UA, con la finalidad de perseverar su vigencia, así como, atender las mejoras o necesidades presentadas.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1106,
+          "identificador": "UA-GIE-001",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo para la Gestión y Administración de TIC en BD y Repositorios de Información Electrónica en las UA",
+          "descripcionTecnica": "Proporcionar apoyo para la gestión de información electrónica a los usuarios que hacen uso de la misma, con la finalidad de obtener de la CGI, la infraestructura de bases de datos y/o repositorios de información electrónica, así como la administración de las bases de datos y el acceso a usuarios. **Nota: Administración de algunas bases de datos locales, mientras se migran al ámbito central.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1107,
+          "identificador": "UA-GIE-002",
+          "version": 0.01,
+          "nombre": "Servicio de apoyo para la Actualización de Información en BD y Repositorios en las UA",
+          "descripcionTecnica": "Proporcionar apoyo para la incorporación y actualización de información en Bases de Datos y los repositorios de información electrónica a cargo de la UA.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1108,
+          "identificador": "UA-GIE-003",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo al Procesamiento de Información Electrónica en las UA",
+          "descripcionTecnica": "Proporcionar apoyo en materia de base de datos a usuarios en la UA durante el procesamiento de la información electrónica y tareas para el aseguramiento de su calidad.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1109,
+          "identificador": "UA-GIE-004",
+          "version": 0.01,
+          "nombre": "Servicio de Diseño e Implementación de Esquemas para las Bases de Datos en las UA",
+          "descripcionTecnica": "Especificar, diseñar, modelar e implementar los esquemas de base de datos que requieran los distintos procesos, proyectos y servicios del Instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1110,
+          "identificador": "UA-GIE-005",
+          "version": 0.01,
+          "nombre": "Servicio de Asesoría en el Uso de Información Electrónica en BD y Repositorios en las UA",
+          "descripcionTecnica": "Proporcionar soporte técnico y asesoría a usuarios en materia de manejo y uso de la información electrónica en BD y repositorios.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1111,
+          "identificador": "UA-SIN-001",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo en la Gestión de los Mecanismos para la Protección de Equipo de Cómputo de Usuario Final en las UA",
+          "descripcionTecnica": "Proporcionar apoyo en la gestión de los mecanismos para la protección de equipo de cómputo de usuario final.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1112,
+          "identificador": "DR-CE-001",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de la Capacitación y Cultura en TIC en el Ámbito Territorial",
+          "descripcionTecnica": "Colaborar con la CGI, en la Identificación de Necesidades de Capacitación en Informática; además de dar seguimiento del Programa de la Formación y Capacitación del Personal Informático en el ámbito territorial, para cubrir las necesidades informáticas de Capacitación.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1113,
+          "identificador": "DR-CE-002",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de Proyectos de TIC en el Ámbito Territorial",
+          "descripcionTecnica": "Realizar los trámites para la gestión, administración y coordinación con la CGI de los proyectos de TIC en el Ámbito Territorial. Conforme a los lineamientos 40 y 41 de TIC del Instituto emitidos en 2018.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1114,
+          "identificador": "DR-CE-003",
+          "version": 0.01,
+          "nombre": "Servicio de Actividades de Aseguramiento de la Normatividad de TIC en el Ámbito Territorial",
+          "descripcionTecnica": "Verificar y dar cumplimiento a las disposiciones normativas para la organización, gobernanza y administración de las Áreas Informáticas, así como para la definición, operación y el uso de la Infraestructura Tecnológica y de los Servicios Informáticos del Instituto Nacional de Estadística y Geografía.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1115,
+          "identificador": "DR-CE-004",
+          "version": 0.01,
+          "nombre": "Servicio de Atención a Obligaciones en el Ámbito Territorial",
+          "descripcionTecnica": "Atender con fundamento en el reglamento interior del INEGI artículo 49 inciso III, las solicitudes de información de los Órganos de Fiscalización, y/o solicitudes de la CGI.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1116,
+          "identificador": "DR-CE-005",
+          "version": 0.01,
+          "nombre": "Servicio de Administración de la actividad informática en la DR y CE",
+          "descripcionTecnica": "Coordinar y brindar seguimiento a las actividades de los servicios informáticos y otras actividades afines a servicios en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1117,
+          "identificador": "DR-CE-006",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo a la Implementación de Estándares y Nuevas Tecnologías en el Ámbito Territorial",
+          "descripcionTecnica": "Atender con fundamento en las políticas para la administración y uso de los servicios tecnológicos, numeral V inciso A, las solicitudes de soporte y analizar la incorporación de nuevas tecnologías.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1118,
+          "identificador": "DR-CE-007",
+          "version": 0.01,
+          "nombre": "Servicio de Provisión de Recursos de TIC en el Ámbito Territorial",
+          "descripcionTecnica": "Hacer y dar seguimiento a las gestiones derivadas de las solicitudes de necesidades en materia de recursos de TIC, con el fin de atender las necesidades de los diferentes proyectos de TIC que se presentan en el Instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1119,
+          "identificador": "DR-CE-008",
+          "version": 0.01,
+          "nombre": "Servicio de Seguimiento a la Ejecución del Gasto Informático en el Ámbito Territorial",
+          "descripcionTecnica": "Dar seguimiento a las gestiones derivadas del presupuesto informático, y verificar que se cuente con suficiencia presupuestal para el pago de compromisos derivados de adquisiciones, contrataciones y actividades en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1120,
+          "identificador": "DR-CE-009",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo a Seguimiento de Contratos en el Ámbito Territorial",
+          "descripcionTecnica": "Dar seguimiento a las medidas y a las gestiones derivadas de los compromisos contractuales adquiridos por el Instituto en materia de TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1121,
+          "identificador": "DR-CE-010",
+          "version": 0.01,
+          "nombre": "Servicio de Control de Bienes y Servicios Considerados como TIC en el Ámbito Territorial",
+          "descripcionTecnica": "Servicio para la gestión de recursos de TIC, así como, el control para la asignación y redistribución de bienes y servicios considerados TIC.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1122,
+          "identificador": "DR-CE-011",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de la Red Datos en el Ámbito Territorial",
+          "descripcionTecnica": "Gestionar y operar los recursos de la Plataforma Transversal de Comunicaciones del Instituto, con la finalidad de favorecer la conectividad de los usuarios a la Red Institucional.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1123,
+          "identificador": "DR-CE-012",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación del Servicio Telefónico en el Ámbito Territorial",
+          "descripcionTecnica": "Gestionar y operar los recursos del servicio de telefonía para proporcionar a los usuarios un medio de comunicación de voz que permita interactuar con otros usuarios dentro y fuera del Instituto coadyuvando a la realización de sus labores. ",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1124,
+          "identificador": "DR-CE-013",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Videoconferencia en el Ámbito Territorial",
+          "descripcionTecnica": "Servicio para gestionar reuniones virtuales en salas designadas a través de equipos de videoconferencia con las Oficinas de INEGI a nivel Nacional, así como Instituciones externas en las cuales el Instituto tiene convenio.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1125,
+          "identificador": "DR-CE-014",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Servicios de Impresión, Fotocopiado y Digitalización de Documentos en el Ámbito Territorial",
+          "descripcionTecnica": "Proporcionar apoyo a la CGI en la gestión de la instalación, reubicación y mantenimiento del acceso a los servicios de impresión, fotocopiado y digitalización de documentos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1126,
+          "identificador": "DR-CE-015",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de Servicios de Cómputo, Almacenamiento y Respaldo en el Ámbito Territorial",
+          "descripcionTecnica": "Gestionar el servicio de respaldo, restauración y resguardo de información electrónica crítica y temporal en medios magnéticos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1127,
+          "identificador": "DR-CE-016",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión y Operación de Servicios de Colaboración en el Ámbito Territorial",
+          "descripcionTecnica": "Servicio para realizar las gestiones necesarias con la finalidad de mantener o proporcionar los servicios de correo y mensajería, así como, colaboración electrónica.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1128,
+          "identificador": "DR-CE-017",
+          "version": 0.01,
+          "nombre": "Servicio de Coordinación con Mesa de Ayuda en el Ámbito Territorial",
+          "descripcionTecnica": "Servicio de colaboración con mesa de ayuda para la coordinación en la atención y seguimiento de solicitudes de los servicios tecnológicos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1129,
+          "identificador": "DR-CE-018",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo para la Gestión y Administración de TIC en BD y Repositorios de Información Electrónica en el ámbito territorial",
+          "descripcionTecnica": "Proporcionar apoyo para la gestión de información electrónica a los usuarios que hacen uso de la misma, con la finalidad de obtener de la CGI, la infraestructura de bases de datos y/o repositorios de información electrónica, así como la administración de las bases de datos y el acceso a usuarios. **Nota: Administración de algunas bases de datos locales, mientras se migran al ámbito central.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1130,
+          "identificador": "DR-CE-019",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico en Equipo de Cómputo y Software a Usuario Final en el Ámbito Territorial",
+          "descripcionTecnica": "Proporcionar el soporte técnico requerido en el ámbito territorial o en su caso, realizar la gestión correspondiente ante la CGOR, por parte de los usuarios en materia de hardware y software.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1131,
+          "identificador": "DR-CE-020",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico en Comunicaciones a Usuario Final en el Ámbito Territorial",
+          "descripcionTecnica": "Proporcionar la gestión para el soporte técnico en red y telefonía, correo electrónico y redes sociales (Sitios de SharePoint, Teams, Yammer, etc.) que requieran los usuarios en las unidades administrativas.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1132,
+          "identificador": "DR-CE-021",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico y Asesoría en Sistemas Informáticos Desarrollados por el Instituto en el Ámbito Territorial",
+          "descripcionTecnica": "Proporcionar directamente o en coordinación con mesa de ayuda, el soporte técnico a los usuarios de aplicativos y herramientas de software desarrollados en el Instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1133,
+          "identificador": "DR-CE-022",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte Técnico en Seguridad Informática a Usuario Final en el Ámbito Territorial",
+          "descripcionTecnica": "Gestionar las solicitudes de soporte a la firma electrónica, búsqueda de malware y spam que requieren los usuarios de equipo de cómputo de usuario final.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1134,
+          "identificador": "DR-CE-023",
+          "version": 0.01,
+          "nombre": "Servicio de Apoyo a la Gestión Y Monitoreo de la Seguridad en Servicios Informáticos e Infraestructura de Cómputo Y Comunicaciones en el Ámbito Territorial",
+          "descripcionTecnica": "Servicio para realizar las gestiones para mantener o proporcionar la Seguridad en la infraestructura informática del instituto.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1135,
+          "identificador": "DR-CE-024",
+          "version": 0.01,
+          "nombre": "Servicio de Gestión de seguridad en sistemas informáticos desarrollados por el Instituto en el ámbito territorial",
+          "descripcionTecnica": "Coordinar la definición y seguimiento a la implementación de las acciones de control para el fortalecimiento de la seguridad informática, para contribuir al aseguramiento de los sistemas informáticos y base de datos, con base en pruebas de seguridad y desempeño en sistemas informáticos, auditorías a sistemas informáticos, coordinación de la incorporación de medidas de seguridad en sistemas informáticos y bases de datos.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 3,
+            "desAmbito": "Direcciones Regionales | Coordinaciones Estatales",
+            "claveAmbito": "DR-CE",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1136,
+          "identificador": "UA-GTIC-009",
+          "version": 0.01,
+          "nombre": "Servicio de Administración y soporte de servidores de aplicativos en la DGGMA",
+          "descripcionTecnica": "Administrar y dar soporte a los Servidores de Cómputo del instituto que permitan la captación, procesamiento y difusión de la información.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 2,
+            "desAmbito": "Unidades Administrativas",
+            "claveAmbito": "UA",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1137,
+          "identificador": "DGI-DPNI-020",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte a Ingeniería de Software",
+          "descripcionTecnica": "Implementar, operar y dar soporte a las herramientas y plataformas de software que sirvan de apoyo al ciclo de desarrollo de software.",
+          "descripcionUsuario": "Que los desarrolladores de software tengan a disposición un conjunto de herramientas y plataformas de software que les apoyen en la estandarización de productos y procesos en las distintas etapas de desarrollo.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 1,
+            "desEstado": "Activo",
+            "claveEstado": "A",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1138,
+          "identificador": "DGI-DDSI-003",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte y Asesoría en Sistemas Transversales",
+          "descripcionTecnica": "Proporcionar soporte para el uso y reutilización de módulos, componentes y subsistemas de la Plataforma Transversal de Herramientas y Sistemas Informáticos.",
+          "descripcionUsuario": "Proporcionar soporte para el uso y reutilización de módulos, componentes y subsistemas de la plataforma de herramientas y sistemas informáticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1139,
+          "identificador": "DGI-DDSI-010",
+          "version": 0.01,
+          "nombre": "Servicio de Innovación y Estándares en Sistemas Transversales",
+          "descripcionTecnica": "Brindar la mejora y optimización en los procesos relacionados al desarrollo de la Plataforma de Herramientas y Sistemas Informáticos y así procurar su continuidad y eficiencia en la operación.",
+          "descripcionUsuario": "Instrumentar mejoras a los procesos de desarrollo de herramientas y sistemas informáticos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1140,
+          "identificador": "DGI-DCC-013",
+          "version": 0.01,
+          "nombre": "Servicio de Seguimiento a Contratos",
+          "descripcionTecnica": "Asegurar que los bienes y servicios de las contrataciones realizadas por la DCC sean otorgados al Instituto en tiempo y forma para mantener los servicios de TIC's en condiciones óptimas de operación.",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1141,
+          "identificador": "DGI-DCC-014",
+          "version": 0.01,
+          "nombre": "Servicio de Infraestructura de TIC y Soporte Técnico en la CDMX",
+          "descripcionTecnica": "-",
+          "descripcionUsuario": "-",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 3,
+            "desEstado": "Retirado",
+            "claveEstado": "R",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1142,
+          "identificador": "DGI-DPNI-021-v0.02",
+          "version": 0.01,
+          "nombre": "Servicio de Organización de las áreas informáticas",
+          "descripcionTecnica": "Diseñar, analizar y actualizar las estructuras organizacionales de la Dirección General de Informática (DGI) y las áreas informáticas de las Unidades Administrativas (UA) del Instituto, asegurando su alineación con el modelo de gobierno de TIC. Así mismo la elaboración y validación de documentos clave como organigramas, funciones y perfiles de puestos, formatos de contratación y distribución de plazas, así como diagnósticos funcionales. Todo esto se realiza conforme a la metodología y procedimientos establecidos por la Dirección General de Administración (DGA), con el fin de garantizar la viabilidad técnica, operativa y presupuestaria de las modificaciones estructurales propuestas.  ",
+          "descripcionUsuario": "Este servicio se encarga de realizar las gestiones administrativas necesarias para crear, modificar o cancelar plazas eventuales relacionadas con actividades informáticas en la DGI y en las UA del Instituto. Así mismo incluye el apoyo en las gestiones solicitadas de la plantilla presupuestal, asegurando que cada solicitud esté respaldada por criterios técnicos y organizacionales que permitan una correcta asignación de recursos humanos.",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 5,
+            "desEstado": "En Captura",
+            "claveEstado": "C",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [
+            {
+              "idProductoServicio": 852,
+              "claveProductoServicio": "1142PROD-001",
+              "nombre": "Dictaminación organizacional de puestos",
+              "descripcion": "Este producto asegura la evaluación y dictaminación de puestos con base en criterios organizacionales, garantizando que la estructura laboral esté alineada con los objetivos estratégicos.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 855,
+                  "clavePerfilProducto": "852PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 853,
+              "claveProductoServicio": "1142PROD-002",
+              "nombre": "Distribución / liberación de plazas eventuales",
+              "descripcion": "Este producto garantiza la asignación y liberación eficiente de plazas eventuales, asegurando que los recursos humanos se distribuyan conforme a las necesidades operativas y a los lineamientos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 856,
+                  "clavePerfilProducto": "853PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 854,
+              "claveProductoServicio": "1142PROD-003",
+              "nombre": "Distribución / liberación de plazas eventuales",
+              "descripcion": "Este producto garantiza la asignación y liberación eficiente de plazas eventuales, asegurando que los recursos humanos se distribuyan conforme a las necesidades operativas y a los lineamientos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 857,
+                  "clavePerfilProducto": "854PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 855,
+              "claveProductoServicio": "1142PROD-004",
+              "nombre": "Distribución / liberación de plazas eventuales",
+              "descripcion": "Este producto garantiza la asignación y liberación eficiente de plazas eventuales, asegurando que los recursos humanos se distribuyan conforme a las necesidades operativas y a los lineamientos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 858,
+                  "clavePerfilProducto": "855PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 856,
+              "claveProductoServicio": "1142PROD-005",
+              "nombre": "Distribución / liberación de plazas eventuales",
+              "descripcion": "Este producto garantiza la asignación y liberación eficiente de plazas eventuales, asegurando que los recursos humanos se distribuyan conforme a las necesidades operativas y a los lineamientos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 859,
+                  "clavePerfilProducto": "856PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 857,
+              "claveProductoServicio": "1142PROD-006",
+              "nombre": "Distribución / liberación de plazas eventuales",
+              "descripcion": "Este producto garantiza la asignación y liberación eficiente de plazas eventuales, asegurando que los recursos humanos se distribuyan conforme a las necesidades operativas y a los lineamientos institucionales.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 860,
+                  "clavePerfilProducto": "857PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 858,
+              "claveProductoServicio": "1142PROD-007",
+              "nombre": "Contratación / ocupación de plazas eventuales",
+              "descripcion": "Este producto garantiza la correcta incorporación de personal en plazas eventuales mediante procesos que aseguran la alineación del perfil con los requerimientos del puesto, contribuyendo a la continuidad operativa y al fortalecimiento del equipo de trabajo.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 861,
+                  "clavePerfilProducto": "858PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 859,
+              "claveProductoServicio": "1142PROD-008",
+              "nombre": "Modificación a la estructura organizacional",
+              "descripcion": "-",
+              "subproducto": false,
+              "eliminado": true,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 862,
+                  "clavePerfilProducto": "859PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 860,
+              "claveProductoServicio": "1142PROD-009",
+              "nombre": "Modificación a la estructura organizacional",
+              "descripcion": "Este producto permite ajustar la estructura organizacional para garantizar su alineación con los objetivos estratégicos, optimizando la distribución de funciones y perfiles para fortalecer la eficiencia operativa y la coherencia institucional.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 863,
+                  "clavePerfilProducto": "860PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            },
+            {
+              "idProductoServicio": 861,
+              "claveProductoServicio": "1142PROD-010",
+              "nombre": "Movimientos Compensados ",
+              "descripcion": "Este producto gestiona la adecuación de la estructura organizacional mediante movimientos compensados que permiten optimizar la distribución de plazas y garantizar la correcta operación institucional, asegurando que cada ajuste contribuya a la eficiencia y al cumplimiento normativo.",
+              "subproducto": false,
+              "eliminado": false,
+              "perfilesProducto": [
+                {
+                  "idPerfilProducto": 864,
+                  "clavePerfilProducto": "861PER-001",
+                  "nombre": "Perfil por defecto (base)",
+                  "eliminado": false
+                }
+              ]
+            }
+          ],
+          "dependencias": []
+        },
+        {
+          "idServicio": 1143,
+          "identificador": "DGI-DPNI-022",
+          "version": 0.01,
+          "nombre": "Servicio de Soporte a Ingeniería de Datos",
+          "descripcionTecnica": "El servicio proporciona la infraestructura tecnológica y los mecanismos de administración necesarios para habilitar y mantener en operación las plataformas institucionales de análisis de datos. Asegura la correcta disponibilidad, continuidad, escalabilidad y seguridad de los entornos de trabajo que permiten a las áreas usuarias acceder, procesar, explorar y analizar información, sin requerir la gestión directa de la infraestructura. ",
+          "descripcionUsuario": "El servicio ofrece a los usuarios institucionales el acceso a entornos administrados de análisis de datos, disponibles bajo lineamientos de seguridad, interoperabilidad y trazabilidad. De esta manera, los usuarios pueden concentrarse en sus actividades de explotación y análisis de la información, mientras la gestión de la infraestructura, el soporte técnico y la administración de los recursos es realizada de forma centralizada. ",
+          "eliminado": false,
+          "estado": {
+            "idEstado": 1,
+            "desEstado": "Activo",
+            "claveEstado": "A",
+            "eliminado": false
+          },
+          "ambito": {
+            "idAmbito": 1,
+            "desAmbito": "Dirección General de Informática",
+            "claveAmbito": "DGI",
+            "eliminado": false
+          },
+          "productosServicio": [],
+          "dependencias": []
+        }
+      ]
+    }
+  }
+}
